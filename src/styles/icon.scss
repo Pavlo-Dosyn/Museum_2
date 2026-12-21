@@ -14,4 +14,15 @@
   &--burger {
     background-image: url('../images/menu.svg');
   }
+
+  &--close {
+    background-image: url('../images/close.svg');
+    width: 22px;
+    height: 22px;
+
+    @include on-desktop {
+      width: 30px;
+      height: 30px;
+    }
+  }
 }

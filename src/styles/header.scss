@@ -66,6 +66,7 @@
 
   &__period {
     display: none;
+
     @include on-desktop {
       display: flex;
       align-items: center;

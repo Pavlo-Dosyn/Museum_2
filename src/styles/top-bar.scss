@@ -4,12 +4,6 @@
   align-items: center;
   padding-block: 30px;
 
-  // min-height: 77px;
-
-  // @include onDesktop {
-  //   min-height: 90px;
-  // }
-
   &__logo img {
     display: flex;
     width: 124px;
@@ -19,8 +13,17 @@
 
   &__actions {
     display: flex;
+
     align-items: center;
-    gap: 40px;
+    gap: 30px;
+
+    @include on-tablet {
+      gap: 40px;
+
+      &--menu {
+        flex-direction: row-reverse;
+      }
+    }
   }
 }
 
@@ -28,6 +31,12 @@
   display: none;
 
   @include on-tablet {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &--menu {
     display: flex;
     align-items: center;
     gap: 4px;
