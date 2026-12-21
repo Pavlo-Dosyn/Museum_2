@@ -5,8 +5,6 @@
   &__content {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    min-height: 100vh;
   }
 
   &__bottom {
@@ -20,10 +18,10 @@
   }
 
   &__info {
-    margin: 50px 0 40px;
+    margin: 45px 0 0;
 
     @include on-tablet {
-      margin: 99px 0 70px;
+      margin: 90px 0 40px;
     }
 
     @include on-desktop {
@@ -52,7 +50,7 @@
     font-size: 16px;
     font-weight: 400;
     color: $white;
-    margin-bottom: 40px;
+    margin-bottom: 80px;
     max-width: 330px;
   }
 

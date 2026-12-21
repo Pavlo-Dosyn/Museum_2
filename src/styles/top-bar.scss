@@ -6,8 +6,8 @@
 
   &__logo img {
     display: flex;
-    width: 124px;
-    height: 37px;
+    width: 117px;
+    height: auto;
     @include hover(transform, scale(1.2));
   }
 
