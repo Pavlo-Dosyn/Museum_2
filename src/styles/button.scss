@@ -1,0 +1,28 @@
+.button {
+  display: block;
+  width: 280px;
+  height: $button-height;
+  line-height: $button-height;
+  background-color: $orange-color;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: $white;
+  @include hover(background-color, $button-hover);
+
+  &:active {
+    background-color: $button-active;
+  }
+
+  &:disabled {
+    background-color: $button-disabled;
+  }
+
+  @include on-tablet {
+    width: 330px;
+  }
+
+  @include on-desktop {
+    width: 270px;
+  }
+}

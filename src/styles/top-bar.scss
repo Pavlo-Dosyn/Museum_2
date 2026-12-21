@@ -1,0 +1,48 @@
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 30px;
+
+  // min-height: 77px;
+
+  // @include onDesktop {
+  //   min-height: 90px;
+  // }
+
+  &__logo img {
+    display: flex;
+    width: 124px;
+    height: 37px;
+    @include hover(transform, scale(1.2));
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+}
+
+.lang {
+  display: none;
+
+  @include on-tablet {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__text {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    color: $white;
+  }
+
+  &__arrow {
+    display: block;
+    width: 10px;
+    height: 7px;
+  }
+}

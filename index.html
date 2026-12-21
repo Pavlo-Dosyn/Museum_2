@@ -1,19 +1,89 @@
 <!doctype html>
-<html lang="en">
+<html
+  lang="en"
+  class="page"
+>
   <head>
     <meta charset="UTF-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
     <title>Title</title>
     <link
       rel="stylesheet"
       href="src/styles/main.scss"
     />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
   </head>
-  <body>
-    <h1>Hello Mate Academy</h1>
-    <script src="src/scripts/main.js"></script>
+  <body class="page__body">
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a
+              href="#"
+              class="top-bar__logo"
+            >
+              <img
+                src="src/images/NAMU.png"
+                alt="namu"
+              />
+            </a>
+            <div class="top-bar__actions">
+              <a
+                href="#"
+                class="icon icon--burger"
+              ></a>
+              <div class="lang">
+                <span class="lang__text">UA</span>
+                <img
+                  src="src/images/dropdown.svg"
+                  alt="dropdown"
+                  class="lang__arrow"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <div class="header__left">
+              <div class="header__info">
+                <span class="header__date">10 серпня - 10 листопада</span>
+                <h1 class="header__title">Мистецтво ХІХ - ХХ ст.</h1>
+                <p class="header__description">
+                  Внесок українських митців у світову культуру 19-20 ст.
+                </p>
+                <a
+                  href="#"
+                  class="button"
+                >
+                  Купити квиток
+                </a>
+              </div>
+              <div class="header__period">
+                <span class="header__period-text">10.08 - 10.10</span>
+                <div class="header__period-line"></div>
+              </div>
+            </div>
+            <div class="header__img"></div>
+          </div>
+        </div>
+      </div>
+    </header>
   </body>
 </html>
