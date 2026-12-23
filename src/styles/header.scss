@@ -1,6 +1,15 @@
 .header {
   background-color: $background;
   position: relative;
+  margin-bottom: 90px;
+
+  @include on-tablet {
+    margin-bottom: 100px;
+  }
+
+  @include on-desktop {
+    margin-bottom: 110px;
+  }
 
   &__content {
     display: flex;
