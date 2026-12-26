@@ -59,4 +59,40 @@
       margin-bottom: 50px;
     }
   }
+
+  &--news {
+    .card {
+      &__img {
+        height: 281px;
+
+        @include on-tablet {
+          height: 330px;
+        }
+
+        @include on-desktop {
+          height: 370px;
+        }
+      }
+
+      &__date {
+        font-size: 14px;
+        line-height: 140%;
+        color: $black;
+      }
+
+      &__title {
+        font-size: 20px;
+        margin-bottom: 20px;
+
+        @include on-tablet {
+          margin-bottom: 18px;
+          line-height: 150%;
+        }
+      }
+
+      &__description {
+        margin-bottom: 0;
+      }
+    }
+  }
 }
